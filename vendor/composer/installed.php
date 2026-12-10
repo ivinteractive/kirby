@@ -1,7 +1,7 @@
 <?php return array(
     'root' => array(
-        'pretty_version' => '3.12.3',
-        'version' => '3.12.3.0',
+        'pretty_version' => '3.12.5',
+        'version' => '3.12.5.0',
         'type' => 'kirby-cms',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -38,8 +38,8 @@
             'dev_requirement' => false,
         ),
         'getkirby/cms' => array(
-            'pretty_version' => '3.12.3',
-            'version' => '3.12.3.0',
+            'pretty_version' => '3.12.5',
+            'version' => '3.12.5.0',
             'type' => 'kirby-cms',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
@@ -89,12 +89,12 @@
             'dev_requirement' => false,
         ),
         'phpmailer/phpmailer' => array(
-            'pretty_version' => 'v6.12.0',
-            'version' => '6.12.0.0',
+            'pretty_version' => 'v7.5.0',
+            'version' => '7.5.0.0',
             'type' => 'library',
             'install_path' => __DIR__ . '/../phpmailer/phpmailer',
             'aliases' => array(),
-            'reference' => 'd1ac35d784bf9f5e61b424901d5a014967f15b12',
+            'reference' => '1e4667f4341d9c084a5ab1f1cb8399f99f5a6741',
             'dev_requirement' => false,
         ),
         'psr/log' => array(
